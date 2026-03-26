@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ashtami Rajeevan | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: #020617;
+      position: sticky;
+      top: 0;
+    }
+
+    header h2 {
+      color: #38bdf8;
+      text-transform: capitalize;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+    }
+
+    .hero span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 18px;
+      opacity: 0.8;
+    }
+
+    .btn-group {
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      margin: 5px;
+      background: #38bdf8;
+      color: black;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+    }
+
+    section {
+      padding: 60px 50px;
+      line-height: 1.6;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .skills span {
+      background: #1e293b;
+      padding: 8px 15px;
+      margin: 5px;
+      display: inline-block;
+      border-radius: 5px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: #334155;
+    }
+
+    a {
+      color: #38bdf8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>Ashtami Rajeevan</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Hi, I'm <span>Ashtami Rajeevan</span></h1>
+  <p>BTech Student | Electronics & Programming Enthusiast</p>
+
+  <div class="btn-group">
+    <button class="btn" onclick="document.getElementById('projects').scrollIntoView()">
+      View Projects
+    </button>
+
+    <button class="btn" onclick="location.href='#contact'">
+      Contact Me
+    </button>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a first-year BTech student at Vimlajyothi Engineering College, Chemperi, 
+    with a strong interest in electronics and programming. I enjoy coding in C and Python 
+    and exploring real-world applications of technology.
+    <br><br>
+    Apart from academics, I enjoy listening to music, drawing, dancing, and reading. 
+    I am a quick learner with good leadership qualities, creative thinking, and a hardworking mindset.
+    <br><br>
+    My goal is to become an engineer in the government sector.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>C Programming</span>
+    <span>Python</span>
+    <span>Electronics Basics</span>
+    <span>Problem Solving</span>
+    <span>Leadership</span>
+    <span>Creativity</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    
+    <div class="card">
+      <h3>Basic Calculator in C</h3>
+      <p>A simple calculator program using C language.</p>
+    </div>
+
+    <div class="card">
+      <h3>Python Number Guessing Game</h3>
+      <p>A fun game built using Python with random number logic.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <p>Email: 
+    <a href="mailto:ashtamirajeevan123@gmail.com">
+      ashtamirajeevan123@gmail.com
+    </a>
+  </p>
+
+  <p>GitHub: 
+    <a href="#">Add your GitHub link</a>
+  </p>
+
+</section>
+
+<footer>
+  <p>© 2026 Ashtami Rajeevan</p>
+</footer>
+
+</body>
+</html>
